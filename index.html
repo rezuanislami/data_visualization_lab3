@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>D3 Dashboard</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #f9fafb;
+        }
+
+        h1 {
+            margin-bottom: 30px;
+        }
+
+        .dashboard {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+
+        .chart-container {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>D3 Multi-Chart Dashboard</h1>
+
+<div class="dashboard">
+    <div id="bubble" class="chart-container"></div>
+    <div id="bar" class="chart-container"></div>
+    <div id="pie" class="chart-container"></div>
+</div>
+
+<!-- ✅ Load D3 ONLY ONCE -->
+<!-- Load D3 first -->
+<script src="https://d3js.org/d3.v7.min.js"></script>
+
+<!-- Load chart classes next -->
+<script src="BubbleChart.js"></script>
+<script src="BarChart.js"></script>
+<script src="PieChart.js"></script>
+
+<!-- Load main LAST -->
+<script src="main.js"></script>
+
+</body>
+</html>
